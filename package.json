@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"eval":"node eval/runner.mjs","lint":"node eval/babellint.mjs"},"dependencies":{"@babel/parser":"^7.26.0","@babel/traverse":"^7.26.0","@types/react":"^19.2.2","@types/react-dom":"^19.2.2","playwright":"^1.48.0","react":"^19.2.0","react-dom":"^19.2.0"}}

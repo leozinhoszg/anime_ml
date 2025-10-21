@@ -1,0 +1,24 @@
+{
+  "targets": ".hover-glow",
+  "sequence": [
+    {
+      "scale": [
+        1,
+        1.05
+      ],
+      "opacity": [
+        1,
+        0.9
+      ],
+      "duration": 200
+    }
+  ],
+  "meta": {
+    "description": "Hover glow effect",
+    "tags": [
+      "hover",
+      "glow",
+      "interactive"
+    ]
+  }
+}

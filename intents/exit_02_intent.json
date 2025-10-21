@@ -1,0 +1,23 @@
+{
+  "targets": ".exit-slide",
+  "sequence": [
+    {
+      "translateX": [
+        0,
+        100
+      ],
+      "opacity": [
+        1,
+        0
+      ],
+      "duration": 500
+    }
+  ],
+  "meta": {
+    "description": "Slide out to right",
+    "tags": [
+      "exit",
+      "slide"
+    ]
+  }
+}

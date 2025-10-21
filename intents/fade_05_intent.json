@@ -1,0 +1,24 @@
+{
+  "targets": ".fade-scale",
+  "sequence": [
+    {
+      "opacity": [
+        0,
+        1
+      ],
+      "scale": [
+        0.8,
+        1
+      ],
+      "duration": 900
+    }
+  ],
+  "meta": {
+    "description": "Fade in with subtle scale",
+    "tags": [
+      "fade",
+      "scale",
+      "entrance"
+    ]
+  }
+}

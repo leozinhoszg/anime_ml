@@ -1,0 +1,26 @@
+{
+  "targets": ".button",
+  "sequence": [
+    {
+      "scale": [
+        1,
+        1.05
+      ],
+      "translateY": [
+        "0px",
+        "-2px"
+      ],
+      "duration": 250,
+      "easing": "easeOutQuad"
+    }
+  ],
+  "meta": {
+    "description": "Button hover with subtle scale and lift effect",
+    "tags": [
+      "hover",
+      "button",
+      "interactive",
+      "lift"
+    ]
+  }
+}

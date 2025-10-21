@@ -1,0 +1,21 @@
+{
+  "targets": ".hover-lift",
+  "sequence": [
+    {
+      "translateY": [
+        0,
+        -5
+      ],
+      "duration": 300,
+      "easing": "easeOutCubic"
+    }
+  ],
+  "meta": {
+    "description": "Hover lift effect",
+    "tags": [
+      "hover",
+      "lift",
+      "card"
+    ]
+  }
+}

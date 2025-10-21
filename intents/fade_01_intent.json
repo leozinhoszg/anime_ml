@@ -1,0 +1,19 @@
+{
+  "targets": ".fade-in",
+  "sequence": [
+    {
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 600
+    }
+  ],
+  "meta": {
+    "description": "Simple fade in",
+    "tags": [
+      "fade",
+      "entrance"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "targets": ".card-hover",
+  "sequence": [
+    {
+      "translateY": [
+        0,
+        -8
+      ],
+      "scale": [
+        1,
+        1.02
+      ],
+      "duration": 350,
+      "easing": "easeOutCubic"
+    }
+  ],
+  "meta": {
+    "description": "Card hover with lift and subtle scale",
+    "tags": [
+      "hover",
+      "card",
+      "lift",
+      "elegant"
+    ]
+  }
+}

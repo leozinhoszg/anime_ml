@@ -1,0 +1,31 @@
+{
+  "targets": ".list-item",
+  "sequence": [
+    {
+      "translateX": [
+        -40,
+        0
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 700,
+      "easing": "easeOutExpo"
+    }
+  ],
+  "stagger": {
+    "each": 80,
+    "from": "first"
+  },
+  "meta": {
+    "description": "Staggered list items entrance from left",
+    "tags": [
+      "stagger",
+      "list",
+      "slide",
+      "fade",
+      "entrance"
+    ]
+  }
+}

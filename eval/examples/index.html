@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Anime Eval</title>
+  <script src="https://unpkg.com/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; }
+    .card { width: 120px; height: 80px; background: #fff; border-radius: 16px; box-shadow: 0 5px 15px rgba(0,0,0,.1); display: grid; place-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  </style>
+</head>
+<body>
+  <div id="root"><div class="grid"><div class="card">A</div><div class="card">B</div><div class="card">C</div></div></div>
+  <script>
+    (function(){ const stamps=[]; let running=true; function tick(t){ if(running){ stamps.push(t); requestAnimationFrame(tick) } } requestAnimationFrame(tick); window.__animeOnStart=performance.now(); setTimeout(()=>{ running=false; window.__animeOnEnd=performance.now(); window.__ANIME_METRICS__={ stamps, start: window.__animeOnStart, end: window.__animeOnEnd } }, 2500) })();
+  </script>
+  <script>/*__USER_CODE__*/</script>
+</body>
+</html>

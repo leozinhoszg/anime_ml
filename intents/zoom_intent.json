@@ -1,0 +1,21 @@
+﻿{
+    "sequence":  [
+                     {
+                         "duration":  400,
+                         "scale":  [
+                                       1,
+                                       1.5
+                                   ],
+                         "easing":  "easeOutQuad"
+                     }
+                 ],
+    "meta":  {
+                 "tags":  [
+                              "zoom",
+                              "image",
+                              "scale"
+                          ],
+                 "description":  "Zoom in effect"
+             },
+    "targets":  ".image"
+}

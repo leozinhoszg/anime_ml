@@ -1,0 +1,24 @@
+{
+  "targets": ".stagger-fade",
+  "sequence": [
+    {
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 600
+    }
+  ],
+  "stagger": {
+    "each": 80,
+    "from": "first"
+  },
+  "meta": {
+    "description": "Staggered fade in",
+    "tags": [
+      "stagger",
+      "fade",
+      "list"
+    ]
+  }
+}

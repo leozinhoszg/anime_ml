@@ -1,0 +1,24 @@
+{
+  "targets": ".stagger-scale",
+  "sequence": [
+    {
+      "scale": [
+        0,
+        1
+      ],
+      "duration": 600
+    }
+  ],
+  "stagger": {
+    "each": 50,
+    "from": "center"
+  },
+  "meta": {
+    "description": "Staggered scale from center",
+    "tags": [
+      "stagger",
+      "scale",
+      "grid"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "targets": ".badge",
+  "sequence": [
+    {
+      "rotate": [
+        -15,
+        0
+      ],
+      "scale": [
+        0.8,
+        1
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 600,
+      "easing": "easeOutBack"
+    }
+  ],
+  "meta": {
+    "description": "Badge entrance with rotation and bounce",
+    "tags": [
+      "rotate",
+      "badge",
+      "entrance",
+      "playful"
+    ]
+  }
+}

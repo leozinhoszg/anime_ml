@@ -1,0 +1,4 @@
+- Evite animar `left/top/width/height`; prefira `transform/opacity`.
+- Sempre faça cleanup com `anime.remove(...)`.
+- Use seletores estáveis via `ref` em React.
+- Respeite `prefers-reduced-motion`.

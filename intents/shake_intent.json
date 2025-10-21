@@ -1,0 +1,27 @@
+{
+  "targets": ".alert",
+  "sequence": [
+    {
+      "translateX": [
+        -10,
+        10,
+        -8,
+        8,
+        -5,
+        5,
+        0
+      ],
+      "duration": 600,
+      "easing": "easeInOutQuad"
+    }
+  ],
+  "meta": {
+    "description": "Alert shake for error feedback",
+    "tags": [
+      "shake",
+      "alert",
+      "error",
+      "feedback"
+    ]
+  }
+}

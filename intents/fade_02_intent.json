@@ -1,0 +1,24 @@
+{
+  "targets": ".fade-slide-up",
+  "sequence": [
+    {
+      "opacity": [
+        0,
+        1
+      ],
+      "translateY": [
+        -20,
+        0
+      ],
+      "duration": 800
+    }
+  ],
+  "meta": {
+    "description": "Fade in with slide up",
+    "tags": [
+      "fade",
+      "slide",
+      "entrance"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "targets": ".card",
+  "sequence": [
+    {
+      "translateY": [
+        -25,
+        0
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "scale": [
+        0.95,
+        1
+      ],
+      "duration": 800,
+      "easing": "easeOutExpo"
+    }
+  ],
+  "meta": {
+    "description": "Card entrance with slide, fade and subtle scale",
+    "tags": [
+      "card",
+      "entrance",
+      "fade",
+      "slide"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "targets": ".grid-item",
+  "sequence": [
+    {
+      "scale": [
+        0,
+        1
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 600,
+      "easing": "easeOutExpo"
+    }
+  ],
+  "stagger": {
+    "each": 50,
+    "from": "center",
+    "grid": [
+      4,
+      4
+    ]
+  },
+  "meta": {
+    "description": "Grid items staggered from center",
+    "tags": [
+      "stagger",
+      "grid",
+      "scale",
+      "center"
+    ]
+  }
+}

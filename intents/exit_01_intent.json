@@ -1,0 +1,20 @@
+{
+  "targets": ".exit-fade",
+  "sequence": [
+    {
+      "opacity": [
+        1,
+        0
+      ],
+      "duration": 400,
+      "easing": "easeInQuad"
+    }
+  ],
+  "meta": {
+    "description": "Simple fade out",
+    "tags": [
+      "exit",
+      "fade"
+    ]
+  }
+}

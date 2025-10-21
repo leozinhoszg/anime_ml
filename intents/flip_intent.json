@@ -1,0 +1,22 @@
+{
+  "targets": ".card",
+  "sequence": [
+    {
+      "rotateY": [
+        0,
+        180
+      ],
+      "duration": 600,
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "meta": {
+    "description": "Card flip animation for reveal",
+    "tags": [
+      "flip",
+      "card",
+      "3d",
+      "reveal"
+    ]
+  }
+}

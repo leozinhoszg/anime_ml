@@ -1,0 +1,22 @@
+{
+  "targets": ".spinner",
+  "sequence": [
+    {
+      "rotate": [
+        0,
+        360
+      ],
+      "duration": 1000,
+      "easing": "linear"
+    }
+  ],
+  "meta": {
+    "description": "Continuous spinner rotation for loading",
+    "tags": [
+      "loading",
+      "spinner",
+      "rotate",
+      "loop"
+    ]
+  }
+}

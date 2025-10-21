@@ -1,0 +1,35 @@
+{
+  "targets": ".card",
+  "sequence": [
+    {
+      "keyframes": [
+        {
+          "opacity": [
+            0,
+            1
+          ],
+          "duration": 300,
+          "easing": "easeOutQuad"
+        },
+        {
+          "translateY": [
+            "20px",
+            "0px"
+          ],
+          "duration": 600,
+          "easing": "easeOutExpo"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Card fade in followed by slide up with proper units and direction",
+    "tags": [
+      "fade",
+      "slide",
+      "card",
+      "entrance",
+      "keyframes"
+    ]
+  }
+}

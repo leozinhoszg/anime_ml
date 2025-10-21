@@ -1,0 +1,23 @@
+{
+  "targets": ".exit-scale",
+  "sequence": [
+    {
+      "scale": [
+        1,
+        0
+      ],
+      "opacity": [
+        1,
+        0
+      ],
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "description": "Scale down exit",
+    "tags": [
+      "exit",
+      "scale"
+    ]
+  }
+}

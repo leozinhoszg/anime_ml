@@ -1,0 +1,13 @@
+{
+  "targets": ".image",
+  "sequence": [{
+    "scale": [1, 1.05],
+    "opacity": [0, 1],
+    "duration": 800,
+    "easing": "easeOutCubic"
+  }],
+  "meta": {
+    "description": "Subtle zoom in effect for images with fade entrance",
+    "tags": ["zoom", "image", "entrance", "fade"]
+  }
+}

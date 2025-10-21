@@ -1,0 +1,11 @@
+[project]
+dependencies = [
+  "transformers>=4.44",
+  "accelerate",
+  "datasets",
+  "peft",
+  "trl",
+  "torch",
+  "fastapi",
+  "uvicorn"
+]

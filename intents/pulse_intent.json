@@ -1,0 +1,28 @@
+{
+  "targets": ".icon",
+  "sequence": [
+    {
+      "scale": [
+        1,
+        1.15,
+        1
+      ],
+      "opacity": [
+        1,
+        0.8,
+        1
+      ],
+      "duration": 800,
+      "easing": "easeInOutQuad"
+    }
+  ],
+  "meta": {
+    "description": "Pulsing icon for attention",
+    "tags": [
+      "pulse",
+      "icon",
+      "loop",
+      "attention"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "targets": ".reveal",
+  "sequence": [
+    {
+      "translateY": [
+        60,
+        0
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "scale": [
+        0.9,
+        1
+      ],
+      "duration": 1000,
+      "easing": "easeOutExpo"
+    }
+  ],
+  "meta": {
+    "description": "Scroll-triggered reveal with slide and fade",
+    "tags": [
+      "scroll",
+      "reveal",
+      "entrance",
+      "fade"
+    ]
+  }
+}

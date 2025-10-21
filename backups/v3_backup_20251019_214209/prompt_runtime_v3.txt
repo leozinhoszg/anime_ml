@@ -1,0 +1,1 @@
+Gere código AnimeJS limpo e de produção. Em React, use useEffect + cleanup; não anime left/top; respeite prefers-reduced-motion.

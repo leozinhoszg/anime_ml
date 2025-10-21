@@ -1,0 +1,28 @@
+{
+  "targets": ".stagger-rotate",
+  "sequence": [
+    {
+      "rotate": [
+        90,
+        0
+      ],
+      "opacity": [
+        0,
+        1
+      ],
+      "duration": 800
+    }
+  ],
+  "stagger": {
+    "each": 120,
+    "from": "first"
+  },
+  "meta": {
+    "description": "Staggered rotate entrance",
+    "tags": [
+      "stagger",
+      "rotate",
+      "creative"
+    ]
+  }
+}

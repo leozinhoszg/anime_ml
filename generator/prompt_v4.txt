@@ -1,0 +1,84 @@
+Gere código AnimeJS v4 limpo e de produção usando a nova API modular.
+
+API v4 (USE ESTA):
+```javascript
+import { animate, createTimeline, stagger, utils } from 'animejs'
+
+// Animação simples
+animate('.element', {
+  translateX: [0, 100],
+  opacity: [0, 1],
+  duration: 800,
+  ease: 'out(2)'
+})
+
+// Timeline
+const tl = createTimeline()
+tl.add('.element', { opacity: [0, 1], duration: 600 })
+  .add('.element', { scale: [1, 1.2], duration: 400 })
+
+// Stagger
+animate('.items', {
+  translateY: [-20, 0],
+  duration: 800
+}, stagger(100))
+
+// Grid stagger
+animate('.grid-item', {
+  scale: [0, 1],
+  duration: 600
+}, stagger(50, { grid: [10, 10], from: 'center' }))
+```
+
+REGRAS v4:
+1. Import destrutivo: import { animate, createTimeline } from 'animejs'
+2. animate() em vez de anime()
+3. ease em vez de easing (sem aspas)
+4. createTimeline() em vez de anime.timeline()
+5. stagger() é função separada, não delay: anime.stagger()
+6. utils para helpers (random, round, etc)
+
+REACT (v4):
+```typescript
+import { animate, stagger } from 'animejs'
+
+export default function Component() {
+  const ref = useRef<HTMLDivElement>(null)
+  
+  useEffect(() => {
+    if (!ref.current) return
+    
+    const anim = animate(ref.current.querySelectorAll('.item'), {
+      translateY: [-50, 0],
+      opacity: [0, 1],
+      duration: 800,
+      ease: 'out(3)'
+    }, stagger(100))
+    
+    return () => anim.pause()
+  }, [])
+  
+  return <div ref={ref}>...</div>
+}
+```
+
+EVITE:
+- anime() (v3) → Use animate() (v4)
+- easing: 'easeOutQuad' → Use ease: 'out(2)'
+- delay: anime.stagger() → Use stagger() direto
+- anime.timeline() → Use createTimeline()
+
+PREFERS-REDUCED-MOTION:
+```javascript
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.element', {...})
+}
+```
+
+CLEANUP React:
+```javascript
+return () => {
+  animation.pause()
+  // ou animation.revert()
+}
+```

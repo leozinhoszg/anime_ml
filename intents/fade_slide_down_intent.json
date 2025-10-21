@@ -1,0 +1,35 @@
+{
+  "targets": ".dropdown",
+  "sequence": [
+    {
+      "keyframes": [
+        {
+          "opacity": [
+            0,
+            1
+          ],
+          "duration": 250,
+          "easing": "easeOutQuad"
+        },
+        {
+          "translateY": [
+            "-12px",
+            "0px"
+          ],
+          "duration": 400,
+          "easing": "easeOutCubic"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Dropdown fade in followed by slide down with proper units",
+    "tags": [
+      "fade",
+      "slide",
+      "dropdown",
+      "menu",
+      "keyframes"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AnimeIntent",
+  "type": "object",
+  "required": ["targets", "sequence"],
+  "properties": {
+    "targets": { "type": ["string", "array"] },
+    "mode": { "enum": ["timeline", "single"], "default": "timeline" },
+    "sequence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "translateX": { "type": ["array", "number"] },
+          "translateY": { "type": ["array", "number"] },
+          "scale": { "type": ["array", "number"] },
+          "rotate": { "type": ["array", "number"] },
+          "opacity": { "type": ["array", "number"] },
+          "duration": { "type": "number", "minimum": 0 },
+          "delay": { "type": "number", "minimum": 0 },
+          "easing": { "type": "string" },
+          "loop": { "type": ["boolean", "number"] },
+          "direction": { "enum": ["normal", "reverse", "alternate"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "stagger": {
+      "type": "object",
+      "properties": {
+        "each": { "type": "number", "minimum": 0 },
+        "from": { "enum": ["first", "last", "center", "start", "end", "random"] }
+      }
+    },
+    "delay": { "type": "number", "minimum": 0 },
+    "reducedMotion": {
+      "type": "object",
+      "properties": { "mode": { "enum": ["skip", "shorten", "scaleDown"] }, "factor": { "type": "number" } },
+      "default": { "mode": "shorten", "factor": 0.35 }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "additionalProperties": false
+}
